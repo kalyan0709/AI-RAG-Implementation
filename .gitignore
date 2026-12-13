@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables (secrets)
+.env
+
+# Editor settings
+.vscode/
+.python-version
+
+# Generated vector index files and databases
+*.faiss
+*.pkl
+*.sqlite3
+*.bin
+link_lists.bin
+header.bin
+length.bin
+
+# Generated output directories and runtime artifacts
+output/
+chroma_db/
+faiss_index/
+
+# Generated sample data files (downloaded/created by notebooks)
+*.txt
+*.pdf
+
